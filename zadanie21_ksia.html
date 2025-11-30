@@ -1,0 +1,62 @@
+<html>
+<head>
+<title>Obliczanie pola i obwodu prostokąta – Igor Ksiazek</title>
+
+<script>
+function Pole_ksia(a_ksia, b_ksia) {
+    let a_liczba = parseFloat(a_ksia);
+    let b_liczba = parseFloat(b_ksia);
+
+    let pole = a_liczba * b_liczba;
+
+    document.getElementsByName("pole")[0].value = pole.toFixed(2);
+    document.getElementById("wyprowadz_pole_ksia").innerHTML =
+        "Pole = " + pole.toFixed(2) + " cm²";
+
+    alert("Pole = " + pole.toFixed(2) + " cm²");
+}
+
+function obwod_ksia(a_ksia, b_ksia) {
+    let a_liczba = parseFloat(a_ksia);
+    let b_liczba = parseFloat(b_ksia);
+
+    let obw = 2 * a_liczba + 2 * b_liczba;
+
+    document.getElementsByName("obw")[0].value = obw.toFixed(2);
+    document.getElementById("wyprowadz_obwod_ksia").innerHTML =
+        "Obwód = " + obw.toFixed(2) + " cm";
+
+    alert("Obwód = " + obw.toFixed(2) + " cm");
+}
+</script>
+
+</head>
+<body>
+
+<h2>Obliczanie pola i obwodu prostokąta</h2>
+
+<form onsubmit="Pole_ksia(a_dana_ksia.value, b_dana_ksia.value);
+                obwod_ksia(a_dana_ksia.value, b_dana_ksia.value);
+                return false;">
+
+Podaj a = <input name="a_dana_ksia" size="6">
+<br><br>
+Podaj b = <input name="b_dana_ksia" size="6">
+<br><br>
+
+<input type="submit" value="Oblicz">
+
+<br><br>
+
+Pole = <input name="pole" size="6">
+Obwód = <input name="obw" size="6">
+
+</form>
+
+<table>
+<tr><td id="wyprowadz_pole_ksia"></td></tr>
+<tr><td id="wyprowadz_obwod_ksia"></td></tr>
+</table>
+
+</body>
+</html>

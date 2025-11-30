@@ -1,0 +1,43 @@
+<html>
+<head>
+<title>KOD – Zadanie 19  Ksiazek</title>
+</head>
+<body>
+
+<h2>KOD zadania 19</h2>
+
+<textarea cols="120" rows="40">
+
+<html> 
+ <head> 
+  <title> Igor Ksiazek 3F</title>
+  <meta charset="UTF-8"> 
+  <link rel="stylesheet" href="styl.css"> 
+ </head> 
+<body> 
+ <script type="text/javascript"> 
+  function pole_ksiazek() 
+   { 
+ var a= parseFloat(document.getElementById('dlugosc').value); 
+ var b= a*a; 
+        document.getElementById("Igor").innerHTML ="Pole kwadratu= "+b.toFixed(2)+" cm^2";  
+   } 
+  function obwod_ksiazek() 
+   { 
+ var a= parseFloat(document.getElementById('dlugosc').value); 
+ var b= 4*a; 
+        document.getElementById("Igor").innerHTML ="Obwód kwadratu= "+b.toFixed(2)+" cm";  
+   } 
+ </script> 
+  <h1>Wszystko o KWADRACIE</h1><br><br> 
+  Podaj długość boku: <input type="text" id="dlugosc" value="podaj długość"> cm<br><br><br> 
+  <input type="button" name="pole_ksiazek" value="Oblicz pole" Onclick="pole_ksiazek()"><br><br> 
+  <input type="button" name="obwod_ksiazek" value="Oblicz obwod" Onclick="obwod_ksiazek()"><br><br> 
+  <div  style="color:red;font-size:50px;"id="Igor"></div> 
+</body> 
+</html>
+
+</textarea>
+
+</body>
+</html>

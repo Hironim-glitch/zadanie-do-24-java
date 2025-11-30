@@ -1,0 +1,61 @@
+<html>
+<head>
+<title>KOD  Zadanie 12  Ksiazek</title>
+</head>
+<body>
+
+<h2>KOD zadania 22</h2>
+
+<textarea cols="120" rows="40">
+
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>Zadanie22 – Obliczanie pola i obwodu</title>
+    <script>
+        function Pole_ksiazek(a_ksia, b_ksia) {
+            return a_ksia * b_ksia;
+        }
+
+        function obwod_ksiazek(a_ksiazek, b_ksiazek) {
+            return 2 * (a_ksiazek + b_ksiazek);
+        }
+
+        function licz() {
+            let a_ksia = parseFloat(document.getElementById("a_dana_ksia").value);
+            let b_ksia = parseFloat(document.getElementById("b_dana_ksia").value);
+
+            let pole = Pole_ksiazek(a_ksia, b_ksia);
+            let obw = obwod_ksiazek(a_ksia, b_ksia);
+
+
+            document.getElementById("wyprowadz_pole_ksia").value = pole;
+            document.getElementById("wyprowadz_obwod_ksia").value = obw;
+        }
+    </script>
+</head>
+<body>
+<h2>Oblicz pole i obwód prostokąta</h2>
+
+<form>
+    <label>Długość a:</label>
+    <input type="number" id="a_dana_ksia" step="any"><br><br>
+
+    <label>Długość b:</label>
+    <input type="number" id="b_dana_ksia" step="any"><br><br>
+
+    <input type="button" value="Oblicz" onclick="licz()"><br><br>
+
+    <label>Pole:</label>
+    <input type="text" id="wyprowadz_pole_ksia" readonly><br><br>
+
+    <label>Obwód:</label>
+    <input type="text" id="wyprowadz_obwod_ksia" readonly><br>
+</form>
+</body>
+</html>   
+
+</textarea>
+
+</body>
+</html>

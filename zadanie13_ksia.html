@@ -1,0 +1,39 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Zadanie 13</title>
+</head>
+<body style="color:green; font-size:30px;">
+
+<script>
+    // Igor Ksiazek 3F 12.10.2025
+
+
+    var m_ksia = prompt("Podaj wartość m:", "");
+
+
+    var m = parseFloat(m_ksia);
+
+
+    if (isNaN(m) || m <= 0) {
+        document.write("Podano niepoprawną wartość m!");
+    } else {
+
+        var ulamek1 = 1 / (m + 1);
+        var ulamek2 = 1 / (m * (m + 1));
+
+        document.write("<h2>Rozkład ułamka egipskiego:</h2>");
+        document.write("1/" + m + " = 1/" + (m + 1) + " + 1/" + (m * (m + 1)) + "<br><br>");
+        
+    }
+
+    function okno_zamknij() {
+        window.close();
+    }
+</script>
+
+<br><br>
+<input type="button" value="Zamknij okno" onclick="okno_zamknij()"/>
+
+</body>
+</html>

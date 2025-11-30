@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Igor Ksiazek 3F2</title>
+<meta charset="utf-8">
+</head>
+<body>
+<div style="color:blue;font-size:34px;">
+<script language="JavaScript">
+
+var liczba1 = prompt("Podaj x1 (w stopniach):", "");
+var liczba2 = prompt("Podaj x2:", "");
+
+var x1_ksia = parseFloat(liczba1);
+var x2_ksia = parseFloat(liczba2);
+
+document.write("X1 = " + x1_ksia + "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;" +
+               "X2 = " + x2_ksia + "<br><br>");
+
+var litery = 5;
+var y1_ksia = 3 * Math.pow(x1_ksia, litery + 2);
+document.write("y1 = " + y1_ksia.toFixed(2) + "<br>");
+
+var rad_x1_ksia = (x1_ksia * Math.PI) / 180;
+var y2_ksia = 2 * Math.cos(rad_x1_ksia) + 3 * Math.sin(rad_x1_ksia);
+document.write("y2 = " + y2_ksia.toFixed(2) + "<br>");
+
+var wyrazenie = Math.pow(x1_ksia, 5) +
+                2 * Math.pow(x2_ksia, 4) * Math.abs(x1_ksia - x2_ksia);
+
+var y3_ksia = Math.cbrt(wyrazenie);
+document.write("y3 = " + y3_ksia.toFixed(2) + "<br>");
+
+</script>
+</div>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>   
+   <head>    
+    <title> Igor Ksiazek 3F</title>    
+    <meta charset="utf-8">   
+   </head>  
+<body> 
+ <div style="color:red;font-size:30px;"> 
+ <script language="JavaScript"> 
+  var liczba1=prompt("liczba1=",""); 
+  var liczba2=prompt("liczba2=",""); 
+  var x1_ksia=parseFloat(liczba1)
+  var x2_ksia=parseFloat(liczba2)
+document.write("x1="+x1_ksia+"&nbsp&nbsp&nbsp&nbsp"+"x2="+x2_ksia+"<br>"); 
+  var y1_ksia=3*math.pow(x1_ksia,5/7);
+document.write("y1="+y1_ksia.toFixed(2)+"<br>");
+
+rad_x1_ksia=(x1_ksia*Math.PI)/180;
+var y2_ksia=2*math.cos(rad_x1_ksia)+3*math.sin(rad_x1_ksia);
+document.write("y2="+y2_ksia.toFixed(2)+"<br>");
+
+akuku=math.pow(x1_ksia,5)+2*math.pow(x2_ksia,4);
+y3_ksia=math.pow(akuku,1/3)*math.abs(x1_ksia-x2_ksia);
+document.write("y3="+y3_ksia.toFixed(2)+"<br>");
+ </script> 
+ </div> 
+</body> 
+</html> 

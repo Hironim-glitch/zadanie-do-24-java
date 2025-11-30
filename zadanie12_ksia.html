@@ -1,0 +1,28 @@
+<html>
+ <body>
+ <div style="color:green;font-size:33px;">
+    <script language="JavaScript">
+// Igor Ksiazek 3F 11.10.2025
+// Zadanie 12
+    var D1_ksia=prompt("Nimerdniamiesiaca=","");
+    var D2_ksia=prompt("NumerdniaMiesiaca=","");
+    var G1_ksia=prompt("Godzina1=","");
+    var G2_ksia=prompt("Godzina2=","");
+    var sekund;
+    var a=parseFloat(D1_ksia);
+     var b=parseFloat(D2_ksia); 
+     var c=parseFloat(G1_ksia);
+     var d=parseFloat(G2_ksia);
+    sekund=(a-b)*24*60*60 + (c-d)*60*60;
+
+     document.write("Ilość sekund między dniami "+a+" i "+b+" i godzinami "+c+" i "+d+" = "+sekund+" sekund <br>");
+    function okno_zamknij_ksiazek()
+    {
+    window.close()
+    }
+    </script>
+ </div>
+ <input type="button" value="zamknij okno" onclick="okno_zamknij_ksiazek()"/>
+ </body>
+</html>
+
